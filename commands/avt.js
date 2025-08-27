@@ -1,0 +1,39 @@
+const { EmbedBuilder } = require("discord.js");
+const items = require("../data/items");
+
+module.exports.run = async (client, msg, args, { loadUsers }) => {
+  let users = loadUsers();
+  let u = users[msg.author.id];
+  if (!u) return msg.channel.send("❌ Bạn chưa có nhân vật!");
+
+  const equip = u.equipped || {};
+  const getItemName = (slotId) => {
+    if (!slotId) return "❌ Chưa trang bị";
+    const item = items.find((it) => it.id === slotId);
+    return item ? item.name : "❌ Không rõ";
+  };
+
+  const embed = new EmbedBuilder()
+    .setColor(0x3498db)
+    .setTitle(`👤 Hồ sơ của ${u.name || msg.author.username}`)
+    .setThumbnail(msg.author.displayAvatarURL({ dynamic: true }))
+    .setDescription(
+      `🌌 Cảnh giới: **${u.realm}** (Tầng ${u.level})\n` +
+        `💎 Linh Thạch: **${u.currency}**\n` +
+        `✨ EXP: ${u.exp}\n\n` +
+        `📊 **Chỉ số**\n` +
+        `⚔️ Công: ${u.stats.atk}\n` +
+        `🛡️ Thủ: ${u.stats.def}\n` +
+        `🪖 Giáp: ${u.stats.armor}\n` +
+        `❤️ HP: ${u.stats.hp}\n` +
+        `🔮 MP: ${u.stats.mp}\n` +
+        `🔥 Nộ: ${u.stats.rage}\n\n` +
+        `🎽 **Trang bị**\n` +
+        `⚔️ Vũ khí: ${getItemName(equip.weapon)}\n` +
+        `🛡️ Giáp: ${getItemName(equip.armor)}\n` +
+        `💍 Nhẫn: ${getItemName(equip.ring)}\n` +
+        `🥾 Giày: ${getItemName(equip.boots)}`
+    );
+
+  msg.channel.send({ embeds: [embed] });
+};

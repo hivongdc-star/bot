@@ -1,0 +1,14 @@
+{
+  "name": "cultivation-discord-bot",
+  "version": "1.0.0",
+  "description": "Discord bot tu tiên với cảnh giới, ngũ hành, exp theo chat",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5"
+  }
+}

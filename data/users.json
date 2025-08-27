@@ -1,0 +1,172 @@
+{
+  "543058474070966272": {
+    "name": "Thiên Vũ",
+    "element": "moc",
+    "race": "nhan",
+    "xp": 1000585,
+    "bio": "",
+    "title": "",
+    "stats": {
+      "atk": 10,
+      "def": 10,
+      "armor": 10,
+      "rage": 0,
+      "hp": 120,
+      "mp": 80
+    },
+    "currency": 111,
+    "daily": {
+      "last": "2025-08-28",
+      "streak": 1
+    },
+    "currencyDaily": {
+      "last": "2025-08-28",
+      "earned": 11
+    },
+    "equipped": {
+      "weapon": null,
+      "armor": null,
+      "ring": null,
+      "boots": null
+    },
+    "exp": 45,
+    "level": 1,
+    "realm": "Luyện Khí"
+  },
+  "579994366534483969": {
+    "name": "Vương Ma Tử",
+    "element": "thuy",
+    "race": "ma",
+    "xp": 80,
+    "bio": "",
+    "title": "",
+    "stats": {
+      "atk": 12,
+      "def": 10,
+      "armor": 10,
+      "rage": 0,
+      "hp": 90,
+      "mp": 100
+    },
+    "currency": 0,
+    "daily": {
+      "last": null,
+      "streak": 0
+    },
+    "currencyDaily": {
+      "last": null,
+      "earned": 0
+    },
+    "equipped": {
+      "weapon": null,
+      "armor": null,
+      "ring": null,
+      "boots": null
+    },
+    "exp": 0,
+    "level": 1,
+    "realm": "Luyện Khí"
+  },
+  "844374494416076801": {
+    "name": "Chu Ngọc Cầm",
+    "element": "moc",
+    "race": "than",
+    "xp": 385,
+    "bio": "Anti Trai Tên Thịnh",
+    "title": "",
+    "stats": {
+      "atk": 14,
+      "def": 11,
+      "armor": 11,
+      "rage": 0,
+      "hp": 119,
+      "mp": 119
+    },
+    "currency": 0,
+    "daily": {
+      "last": null,
+      "streak": 0
+    },
+    "currencyDaily": {
+      "last": null,
+      "earned": 0
+    },
+    "equipped": {
+      "weapon": null,
+      "armor": null,
+      "ring": null,
+      "boots": null
+    },
+    "exp": 0,
+    "level": 1,
+    "realm": "Luyện Khí"
+  },
+  "1014894855400476692": {
+    "name": "Ách vận đế tôn",
+    "element": "kim",
+    "race": "ma",
+    "xp": 190,
+    "bio": "Ta là Thiên Đố",
+    "title": "",
+    "stats": {
+      "atk": 12,
+      "def": 11,
+      "armor": 12,
+      "rage": 0,
+      "hp": 95,
+      "mp": 100
+    },
+    "currency": 104,
+    "daily": {
+      "last": "2025-08-28",
+      "streak": 1
+    },
+    "currencyDaily": {
+      "last": "2025-08-28",
+      "earned": 4
+    },
+    "equipped": {
+      "weapon": null,
+      "armor": null,
+      "ring": null,
+      "boots": null
+    },
+    "exp": 15,
+    "level": 1,
+    "realm": "Luyện Khí"
+  },
+  "1245365930243129345": {
+    "name": "Thiên Hoàng",
+    "element": "thuy",
+    "race": "ma",
+    "xp": 55,
+    "bio": "",
+    "title": "",
+    "stats": {
+      "atk": 12,
+      "def": 10,
+      "armor": 10,
+      "rage": 0,
+      "hp": 90,
+      "mp": 100
+    },
+    "currency": 110,
+    "daily": {
+      "last": "2025-08-28",
+      "streak": 1
+    },
+    "currencyDaily": {
+      "last": "2025-08-28",
+      "earned": 10
+    },
+    "equipped": {
+      "weapon": null,
+      "armor": null,
+      "ring": null,
+      "boots": null
+    },
+    "exp": 30,
+    "level": 1,
+    "realm": "Luyện Khí"
+  }
+}
